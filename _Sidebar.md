@@ -12,7 +12,6 @@
       - [Methods](Methods_T_Aml_Editor_Plugin_Base_PluginBase)
       - [Events](Events_T_Aml_Editor_Plugin_Base_PluginBase)
       - [Fields](Fields_T_Aml_Editor_Plugin_Base_PluginBase)
-        - [PluginBase.commands Field](F_Aml_Editor_Plugin_Base_PluginBase_commands)
     - [DockPositionEnum Enumeration](T_Aml_Editor_Plugin_Contracts_DockPositionEnum)
     - [IAMLEditorExternalsPlugin Interface](T_Aml_Editor_Plugin_Contracts_IAMLEditorExternalsPlugin)
       - [Properties](Properties_T_Aml_Editor_Plugin_Contracts_IAMLEditorExternalsPlugin)
