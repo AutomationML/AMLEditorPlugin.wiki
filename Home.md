@@ -1,3 +1,10 @@
+---
+
+![][1]
+
+---
+
+
 # AutomationML Editor API Reference Guide
 
 The **Aml.Editor.Plugin.Contract** allows to implement editor extensions for the AutomationML Editor. These extensions are loaded as PlugIns into the AutomationML editor at startup. **AutomationML editor** has been developed by the AutomationML society in order to visualize major AutomationML concepts and provides functionality to visualize, create and edit AutomationML/CAEX files. The AutomationML editor is suited for educational purposes and a perfect entry point for learning, experimenting and understanding AutomationML. However, the number of features and functionalities of the AutomationML editor does not represent the entire modeling scope of AutomationML. AutomationML editor and all related software products are provided by AutomationML e.V. and distributed under the MIT license. PlugIns may extend the modeling capabilities of the AutomationML editor. The here defined PlugIn API can be applied, in courses and lectures to spread the knowledge about AutomationML and to get practice in AutomationML programming. This API, the AutomationML Editor and the AMLEngine, which is the basic API for AutomationML programming, are based on the .NET Framework.
@@ -45,3 +52,8 @@ A PlugIn installation is performed exclusively for the local user of the editor.
 
 #### Other Resources
 <a href="a8934f88-1ee8-4608-b0b2-9a835c95edf7">Version History</a><br />
+
+
+
+
+[1]: https://raw.githubusercontent.com/AutomationML/AMLEngine2.1/master/img/AutomationML-Logo.png
